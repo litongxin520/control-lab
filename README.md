@@ -1,5 +1,12 @@
 # control-lab：自动控制理论工具箱
 
+[中文](README.md) | [English](README.en.md)
+
+[![CI](https://github.com/litongxin520/control-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/litongxin520/control-lab/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/litongxin520/control-lab?style=social)](https://github.com/litongxin520/control-lab/stargazers)
+
+![Root locus with direction arrows](docs/root_locus.png)
+
+
 一个用纯数值方法实现的自动控制理论工具箱（Python + numpy + matplotlib），不依赖
 python-control / scipy，适合课程学习、作业验算与二次开发。所有数值都用教材例题
 做了单元测试验证。

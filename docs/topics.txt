@@ -1,0 +1,13 @@
+# Suggested GitHub topics (Settings -> General -> Topics), one per line:
+control-theory
+automatic-control
+root-locus
+bode-plot
+nyquist
+pid
+transfer-function
+python
+numpy
+matplotlib
+education
+signal-processing
